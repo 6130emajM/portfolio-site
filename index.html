@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Martavis James | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Smoke/Mist Overlay -->
+    <div class="smoke-overlay">
+        <div class="smoke-layer">
+            <div class="smoke-cloud smoke-cloud-1"></div>
+            <div class="smoke-cloud smoke-cloud-2"></div>
+            <div class="smoke-cloud smoke-cloud-3"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#case-studies" class="nav-link">Case Studies</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#recent-work" class="nav-link">Recent work</a></li>
+                <li><a href="#contact" class="nav-link">Get In Touch</a></li>
+            </ul>
+            
+            <div class="nav-social">
+                <a href="https://linkedin.com/in/martavis-james-b81776317" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/6130emajM" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://twitter.com/isiamtsibusotam" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Canvas for particle animation -->
+        <canvas id="hero-canvas"></canvas>
+        
+        <!-- Animated background orbs - icy blue -->
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title"><span class="typing-text">Martavis James</span></h1>
+                <p class="hero-description">
+                    Creative developer passionate about building beautiful, 
+                    functional web experiences. Specializing in modern web 
+                    technologies and user-centered design.
+                </p>
+                <a href="#contact" class="btn btn-primary frost-border">
+                    Let's get started
+                    <i class="fas fa-chevron-right"></i>
+                </a>
+                
+                <!-- Worked With -->
+                <div class="worked-with">
+                    <p class="worked-with-label">Worked with</p>
+                    <div class="company-logos">
+                        <div class="company-logo">↻ ClickUp</div>
+                        <div class="company-logo">📦 Dropbox</div>
+                        <div class="company-logo">PAYCHEX</div>
+                        <div class="company-logo">◇ elastic</div>
+                        <div class="company-logo">stripe</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="profile-image-wrapper">
+                    <div class="profile-image deep-shadow">
+                        <img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69288667327dc19dfc4fce3f/9e38a20e1_Whisk_fd2035c6143c5f4a0ac44474e38b0e04dr.jpeg" alt="Martavis James">
+                        <div class="frost-overlay"></div>
+                    </div>
+                    <!-- Decorative floating elements -->
+                    <div class="hero-decoration hero-decoration-1"></div>
+                    <div class="hero-decoration hero-decoration-2"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Case Studies</h2>
+                <p class="section-description">
+                    Explore some of my recent projects and see how I help businesses achieve their goals.
+                </p>
+            </div>
+            
+            <div class="case-studies-grid">
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=400&fit=crop" alt="E-Commerce Redesign">
+                    </div>
+                    <div class="case-study-content">
+                        <h3>E-Commerce Redesign</h3>
+                        <p>Increased conversion rates by 40% through UX improvements and streamlined checkout process.</p>
+                        <div class="case-study-tags">
+                            <span class="tag">UX Design</span>
+                            <span class="tag">E-Commerce</span>
+                            <span class="tag">Conversion</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&h=400&fit=crop" alt="Mobile App Design">
+                    </div>
+                    <div class="case-study-content">
+                        <h3>Mobile App Design</h3>
+                        <p>Designed a fitness tracking app with intuitive UI resulting in 100k+ downloads.</p>
+                        <div class="case-study-tags">
+                            <span class="tag">Mobile</span>
+                            <span class="tag">UI Design</span>
+                            <span class="tag">Fitness</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="case-study-card">
+                    <div class="case-study-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop" alt="Dashboard Analytics">
+                    </div>
+                    <div class="case-study-content">
+                        <h3>Dashboard Analytics</h3>
+                        <p>Created data visualization dashboard for enterprise clients with real-time insights.</p>
+                        <div class="case-study-tags">
+                            <span class="tag">Dashboard</span>
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Enterprise</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Testimonials</h2>
+                <p class="section-description">
+                    What my clients say about working with me.
+                </p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-mark">"</div>
+                    <p class="testimonial-text">Working with this developer was an absolute pleasure. They delivered beyond our expectations and on time.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Sarah Johnson">
+                        <div>
+                            <p class="author-name">Sarah Johnson</p>
+                            <p class="author-role">CEO, TechStart</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-mark">"</div>
+                    <p class="testimonial-text">Exceptional attention to detail and great communication throughout the project. Highly recommended!</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Michael Chen">
+                        <div>
+                            <p class="author-name">Michael Chen</p>
+                            <p class="author-role">Product Manager, DesignCo</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-mark">"</div>
+                    <p class="testimonial-text">They transformed our vision into reality. The end result exceeded all our expectations.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Emily Davis">
+                        <div>
+                            <p class="author-name">Emily Davis</p>
+                            <p class="author-role">Founder, CreativeHub</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Work Section -->
+    <section id="recent-work" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Recent Work</h2>
+                <p class="section-description">
+                    A showcase of my latest projects and creative endeavors.
+                </p>
+            </div>
+            
+            <div class="recent-work-grid">
+                <div class="work-item">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=400&h=300&fit=crop" alt="Brand Identity">
+                    </div>
+                    <h3>Brand Identity</h3>
+                    <p>Branding</p>
+                </div>
+                
+                <div class="work-item">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=300&fit=crop" alt="Website Redesign">
+                    </div>
+                    <h3>Website Redesign</h3>
+                    <p>Web Design</p>
+                </div>
+                
+                <div class="work-item">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop" alt="Mobile Application">
+                    </div>
+                    <h3>Mobile Application</h3>
+                    <p>App Design</p>
+                </div>
+                
+                <div class="work-item">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Marketing Campaign">
+                    </div>
+                    <h3>Marketing Campaign</h3>
+                    <p>Digital Marketing</p>
+                </div>
+            </div>
+            
+            <div class="section-cta">
+                <a href="#" class="btn btn-outline">
+                    View All Work
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">
+                    Have a project in mind? Let's create something amazing together.
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <p class="contact-label">Email</p>
+                        <p class="contact-value">15ehtkradliveegasgnikramylix34@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <p class="contact-label">GitHub</p>
+                        <p class="contact-value"><a href="https://github.com/6130emajM">github.com/6130emajM</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <p class="contact-label">LinkedIn</p>
+                        <p class="contact-value"><a href="https://linkedin.com/in/martavis-james-b81776317">Martavis James</a></p>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <a href="https://linkedin.com/in/martavis-james-b81776317" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://twitter.com/isiamtsibusotam" class="social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary btn-block frost-border">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">© 2025 Martavis James. All rights reserved.</p>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#case-studies">Case Studies</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#recent-work">Recent work</a></li>
+                    <li><a href="#contact">Get In Touch</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
